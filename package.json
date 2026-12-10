@@ -1,0 +1,1 @@
+{"name":"pulse-rivals","version":"1.0.0","private":true,"scripts":{"serve":"npx http-server . -p 8080","prep":"mkdir -p www && cp index.html style.css *.js www/","sync":"npm run prep && npx cap sync android","open":"npx cap open android"}}

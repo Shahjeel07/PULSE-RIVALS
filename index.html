@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Pulse Rivals</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="cv"></canvas><div id="toast"></div>
+<div id="app">
+<section id="splash" class="s on"><h1>PULSE<br>RIVALS</h1><p>EVERY MILLISECOND COUNTS</p><div class="ld"><i id="ldb"></i></div></section>
+<section id="menu" class="s"><h1 class="sm">PULSE<br>RIVALS</h1><div class="card"><b id="rk"></b> · <span id="lvl"></span><br>🪙 <b id="co"></b> · XP <b id="xp"></b><div id="devb"></div></div>
+<button class="b big" data-a="play">▶ PLAY</button><button class="b" data-a="levels">LEVELS</button><button class="b" data-a="profile">PROFILE &amp; RIVALS</button><button class="b" data-a="settings">SETTINGS</button></section>
+<section id="levels" class="s"><h2>SELECT LEVEL</h2><div id="grid"></div><button class="b" data-a="back">BACK</button></section>
+<section id="profile" class="s"><h2>PROFILE</h2><div id="pfi" class="card"></div><button class="b" data-a="back">BACK</button></section>
+<section id="settings" class="s"><h2>SETTINGS</h2><label>SOUND <input type="range" id="vol" min="0" max="1" step=".05"></label><label>MUSIC <input type="range" id="mus" min="0" max="1" step=".05"></label><label>MUTE ALL <input type="checkbox" id="mute"></label><button class="b" data-a="privacy">AD PRIVACY CHOICES</button><button class="b" data-a="reset">RESET PROGRESS</button><button class="b" data-a="back">BACK</button></section>
+<section id="game" class="s"><div id="hud"><div class="pl"><small>YOU</small><b id="ps">0</b><em id="pc"></em><div class="mt"><i id="pm"></i></div></div><div class="ai"><div id="av"></div><div><small id="an"></small><b id="as">0</b><em id="ac"></em><div class="mt"><i id="am"></i></div></div></div></div><div id="msg"></div><div id="info"><span id="lv2"></span><span id="lf"></span><span id="rd"></span></div><button class="b sq" data-a="pause">❚❚</button><button class="b" id="pw" data-a="power">⚡ PULSE SLOW</button></section>
+<section id="pause" class="s"><h2>PAUSED</h2><button class="b big" data-a="resume">RESUME</button><button class="b" data-a="retry">RESTART</button><button class="b" data-a="menu">QUIT</button></section>
+<section id="result" class="s"><h1 class="sm" id="rt"></h1><div class="card" id="rs"></div><button class="b big" id="bn" data-a="next">NEXT LEVEL ▶</button><button class="b" id="bd" data-a="dbl">🎬 DOUBLE COINS</button><button class="b" id="bv" data-a="rev">🎬 EXTRA RETRY</button><button class="b" data-a="retry">RETRY</button><button class="b" data-a="menu">MENU</button></section>
+</div>
+<script src="storage.js"></script><script src="audio.js"></script><script src="ai.js"></script><script src="ads.js"></script><script src="game.js"></script></body></html>
